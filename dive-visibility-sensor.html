@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dive Visibility Sensor — SK.</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">SK.</a>
+  <ul class="nav-links">
+    <li><a href="../index.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="container">
+    <section class="project-hero">
+      <div class="project-hero-meta">
+        <a href="../index.html" class="project-back">← All Projects</a>
+      </div>
+      <h1>Dive Visibility Sensor</h1>
+      <div class="project-meta-row">
+        <div class="project-meta-item">
+          <span class="project-meta-label">Client</span>
+          <span class="project-meta-value">Garmin</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Timeline</span>
+          <span class="project-meta-value">Fall 2024 – Spring 2025</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Role</span>
+          <span class="project-meta-value">Housing Design, Waterproofing, Testing</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Skills</span>
+          <span class="project-meta-value">SolidWorks · Electronics · Waterproofing</span>
+        </div>
+      </div>
+    </section>
+
+    <img class="project-hero-img"
+      src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/aa889fc5-77d0-4fc8-b8a5-3bd3d055c041/ChatGPT+Image+Aug+26%2C+2025%2C+08_35_40+AM.png"
+      alt="Dive Visibility Sensor" />
+
+    <div class="project-body">
+
+      <div class="chapter">
+        <span class="chapter-label">Project Overview</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>Scuba divers currently estimate underwater visibility by eye — no reliable device exists to measure it. Our team partnered with <strong>Garmin</strong> to design a prototype that quantifies visibility using turbidity measurements and wirelessly displays the data.</p>
+
+      <h3>Design Criteria</h3>
+      <ul>
+        <li><strong>Waterproof & Pressure-Resistant:</strong> Withstand 60 ft depth (IP68) with 1.5× safety factor</li>
+        <li><strong>Accurate & Usable:</strong> Repeatable visibility data within ±10 ft, compact and easy to mount</li>
+        <li><strong>Reliable & Sustainable:</strong> ≥1.5 hr battery life (achieved &gt;8 hrs), shock/drop safe, minimal ocean pollution</li>
+      </ul>
+
+      <div class="chapter">
+        <span class="chapter-label">Key Components</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <ul>
+        <li><strong>ESP32 + SD Card:</strong> Microcontroller for data logging and wireless upload</li>
+        <li><strong>Turbidity Sensor:</strong> Captures visibility readings underwater</li>
+        <li><strong>Induction Charging Coil:</strong> Enables wireless charging to avoid openings in housing</li>
+        <li><strong>Velcro + D-Ring Attachment:</strong> Simple, reliable mounting to a diver's BCD</li>
+      </ul>
+
+      <p>Knowing these four components would define the design, I modeled a compact <strong>SolidWorks</strong> enclosure that fit them securely while withstanding dive pressures. By combining <strong>SLS Nylon 12</strong>, a <strong>marine-grade epoxy</strong> coating, and a <strong>custom silicone gasket</strong>, I developed a waterproof housing proven pressure-resistant to 3-bar (≈60 ft).</p>
+
+      <div class="project-img-grid">
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/0666f1d5-e6e9-4871-8dd4-6196470cf9f5/Screenshot+2025-09-10+at+10.06.01%E2%80%AFPM.png" alt="D-Ring and Velcro" />
+          <p class="img-caption">D-Ring and Velcro attachment system</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/64af1f6b-46f6-4542-89cb-1ebeb4bbef71/Screenshot+2025-09-10+at+10.05.42%E2%80%AFPM.png" alt="Turbidity sensor" />
+          <p class="img-caption">Turbidity sensor</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/4303bfce-01ea-4856-882e-718bf991bdec/Screenshot+2025-09-10+at+9.55.38%E2%80%AFPM.png" alt="Induction charging" />
+          <p class="img-caption">Induction charging coil</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/dc1b538b-6b72-44d5-b965-47b19e577467/Screenshot+2025-09-10+at+9.57.51%E2%80%AFPM.png" alt="ESP32 and SD card" />
+          <p class="img-caption">ESP32 and SD card module</p>
+        </div>
+      </div>
+
+      <div class="chapter">
+        <span class="chapter-label">Housing Design</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>The housing went through multiple prototype generations, from early designs testing general form and component layout, to later designs refining gasket grooves, fastener placement, material selection, and internal mounts.</p>
+
+      <h4>Final Housing Specs</h4>
+      <ul>
+        <li>Flat Gasket Gland with compression V-groove</li>
+        <li>Nylon 12 SLS 3D Printed</li>
+        <li>Internal mounts for electronics integration</li>
+      </ul>
+
+      <div class="project-img-grid">
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/0c75ba43-f87e-4cec-ad34-3aaf9d986d9a/Screenshot+2025-09-10+at+8.52.11%E2%80%AFPM.png" alt="Final housing design" />
+          <p class="img-caption">Final housing design</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/3f1f55ff-ff99-4d37-a3d3-ebc0f57affb2/Screenshot+2025-09-10+at+10.33.00%E2%80%AFPM.png" alt="Housing iteration" />
+          <p class="img-caption">Housing design iteration progression</p>
+        </div>
+      </div>
+
+      <div class="chapter">
+        <span class="chapter-label">Waterproofing</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>For the gasket analysis, the material used is <strong>Silicone 50A</strong> — a general-purpose rubber compatible with solvents and soft chemicals. Dimensions were determined using <strong>Parker Hannifin</strong> specifications.</p>
+
+      <h3>Seal & Fastener Testing Protocol</h3>
+      <p>3-bar (≈60 ft) hyperbaric tests, 1-hr submersion, water-indication stickers, controlled torque.</p>
+      <ul>
+        <li><strong>Seal geometry:</strong> Flat silicone 50A gasket + V-ridge delivered the most uniform compression and repeatable, leak-free seals</li>
+        <li><strong>Screw head type:</strong> Socket head with washers avoided local wedging and reduced seepage vs countersunk heads</li>
+        <li><strong>Screw location:</strong> Screws outside the gasket path eliminated capillary leak paths caused by screws inside the seal</li>
+      </ul>
+
+      <div class="callout">
+        FEA analysis confirmed the housing withstands <strong>3.0 bar (300,000 Pa)</strong> at 60 ft underwater, with a yield strength of 6.000×10⁷ Pa.
+      </div>
+
+      <div class="project-img-grid">
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/6e294a09-554a-4163-81ca-8e0a083cfef1/FEA.png" alt="FEA analysis" />
+          <p class="img-caption">FEA Analysis</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/8ef34126-c411-49a6-8d80-2445bbb40895/Screenshot+2025-09-10+at+8.51.12%E2%80%AFPM.png" alt="First waterproof prototype" />
+          <p class="img-caption">First waterproof prototype</p>
+        </div>
+      </div>
+
+      <div class="chapter">
+        <span class="chapter-label">Final Design</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>The final design brought together all testing and iteration into a compact, diver-friendly device. The waterproof housing — sealed with a silicone gasket and secured by socket head screws — keeps electronics safe to 60 ft. Simple piezo switches and LED indicators give divers clear feedback, while the Velcro strap makes it easy to mount on a BCD.</p>
+
+      <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/e4d34346-aa85-4af7-acbc-50ac958cd6c4/Screenshot+2025-09-10+at+8.43.46%E2%80%AFPM.png"
+        alt="Final design" style="border-radius: var(--radius-lg); margin-top: 1rem;" />
+
+    </div>
+
+    <nav class="project-nav">
+      <a href="mxp-vision-kiosk.html">← MxP Vision Kiosk</a>
+      <a href="calm-hr-monitor.html">Next: Calm HR Monitor →</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">SK.</span>
+    <ul class="footer-links">
+      <li><a href="https://www.instagram.com/lil.makings/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="http://www.linkedin.com/in/sarah-kate-ashton-66541827a" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:sarahkateashton21@gmail.com">Email</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 Sarah Kate Ashton</p>
+  </div>
+</footer>
+
+</body>
+</html>

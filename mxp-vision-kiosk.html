@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MxP Vision Kiosk — SK.</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">SK.</a>
+  <ul class="nav-links">
+    <li><a href="../index.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About</a></li>
+  </ul>
+</nav>
+
+<main>
+  <div class="container">
+    <section class="project-hero">
+      <div class="project-hero-meta">
+        <a href="../index.html" class="project-back">← All Projects</a>
+      </div>
+      <h1>MxP Vision Kiosk</h1>
+      <div class="project-meta-row">
+        <div class="project-meta-item">
+          <span class="project-meta-label">Client</span>
+          <span class="project-meta-value">Toshiba</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Timeline</span>
+          <span class="project-meta-value">August 2024 – August 2025</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Role</span>
+          <span class="project-meta-value">Mechanical Engineering Internship</span>
+        </div>
+        <div class="project-meta-item">
+          <span class="project-meta-label">Skills</span>
+          <span class="project-meta-value">SolidWorks · PDM · DFM · ESD Testing</span>
+        </div>
+      </div>
+    </section>
+
+    <img class="project-hero-img"
+      src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/de15aed6-702f-4645-9698-7014a8c9d4dc/RVK+For+Sarah.+HERO+SHOT+items+copy.jpg"
+      alt="MxP Vision Kiosk hero shot" />
+
+    <div class="project-body">
+
+      <div class="chapter">
+        <span class="chapter-label">Project Overview</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>The <strong>MxP Vision Kiosk</strong> is Toshiba's latest self-checkout system, consisting of over 800 mechanical and electronic components. During my internship, I contributed to the mechanical design, prototyping, and validation of key subsystems. My work focused on <strong>improving manufacturability</strong>, ensuring electrostatic discharge (ESD) <strong>compliance</strong>, and overall <strong>defect resolution</strong>.</p>
+
+      <div class="chapter">
+        <span class="chapter-label">Manual Reset Button</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>In the self-checkout computer, the <strong>manual reset pin</strong> failed to work as intended. Through testing, we determined that the <strong>pin throw was too short</strong>, and pressing the button did not trigger a reset.</p>
+      <p>I redesigned the button in <strong>SolidWorks</strong> to extend its actuation and ensure reliable engagement with the reset pin. I prototyped iterations on in-house FDM printers, updated the engineering drawings, and submitted the design for manufacturer tooling, which was approved.</p>
+
+      <h3>Key Design Changes</h3>
+      <ul>
+        <li>Reduced <strong>2 mm from the pin arm</strong> to improve clearance</li>
+        <li>Reduced <strong>2 mm from the overall width</strong> to fit within the housing</li>
+      </ul>
+
+      <div class="callout">
+        To prevent a <strong>3-week launch delay</strong> while tooling was completed, I sourced Nylon 12 multijet parts from Protolabs for the first 30 units. I coordinated with suppliers to order die-cut adhesive, manually applied it to each part, and assembled them onto the systems — enabling on-time shipment of the first production units.
+      </div>
+
+      <div class="project-img-grid">
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/7b24c16e-a0bb-4274-83d0-b779b69bb166/Screenshot+2025-09-11+at+11.28.51%E2%80%AFAM.png" alt="Reset button redesign" />
+          <p class="img-caption">Redesigned reset button with longer pin throw</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/2db0cefd-73ba-4b31-b68c-cf4806d4b908/Screenshot+2025-09-11+at+11.29.11%E2%80%AFAM.png" alt="Button iterations" />
+          <p class="img-caption">FDM iterations (top row), Protolabs production parts (bottom row)</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/503a5ef1-672b-4486-bfae-70bbcc19eeed/Screenshot+2025-09-11+at+11.27.47%E2%80%AFAM.png" alt="Button detail" />
+        </div>
+      </div>
+
+      <div class="chapter">
+        <span class="chapter-label">ESD Compliance Testing</span>
+        <div class="chapter-line"></div>
+      </div>
+
+      <p>To ensure the kiosks met <strong>IEC electrostatic discharge (ESD) standards</strong>, I ran compliance tests and diagnosed failures where static discharge disrupted the touch interfaces.</p>
+
+      <h3>Grounding Solutions Evaluated</h3>
+      <ul>
+        <li><strong>Spring finger inside the scale pad</strong> to ground the internal circuit boards</li>
+        <li><strong>Spring finger on the ring light</strong> contacting the metal scale pad housing</li>
+        <li><strong>Copper tape</strong> wrapped around the ring light, grounded to the chassis</li>
+        <li><strong>Impedance beads</strong> added to the pogo pin connection on the ring light</li>
+      </ul>
+
+      <p>Each concept was tested using an ESD gun at controlled voltages. I documented performance, compared trade-offs, and reported results to the engineering team.</p>
+
+      <div class="project-img-grid">
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/92d90d57-9aae-4080-a6c2-67d812c7fe32/Screenshot+2025-09-11+at+11.55.14%E2%80%AFAM.png" alt="Ring light grounding solution" />
+          <p class="img-caption">Final ring light grounding solution</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/26195ce8-4456-47e8-8b16-917f8eeba3ea/Screenshot+2025-09-11+at+11.54.02%E2%80%AFAM.png" alt="Test result documentation" />
+          <p class="img-caption">Test result documentation spreadsheet</p>
+        </div>
+        <div>
+          <img src="https://images.squarespace-cdn.com/content/v1/67a173837e75be0959dd3ac3/82d40702-6bb3-4f18-984f-3e3267d2dfe2/Screenshot+2025-09-11+at+11.53.39%E2%80%AFAM.png" alt="ESD testing" />
+          <p class="img-caption">ESD testing on MxP Vision Kiosk</p>
+        </div>
+      </div>
+
+      <h3>Final Solution</h3>
+      <p>After evaluating multiple grounding strategies, the most reliable solution combined a <strong>spring finger in the scale pad</strong> with improved firmware — eliminating the need for copper tape and ensuring consistent grounding. This design passed IEC <strong>air gap and contact discharge tests up to ±15 kV</strong>, meeting both industry and TGCS standards.</p>
+
+      <p>I built a tracking spreadsheet logging each test run including voltage, polarity, number of strikes, pass/fail results, and recovery times — allowing the team to quickly see trends, identify weak points, and converge on a robust solution.</p>
+
+    </div>
+
+    <nav class="project-nav">
+      <span></span>
+      <a href="dive-visibility-sensor.html">Next: Dive Visibility Sensor →</a>
+    </nav>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">SK.</span>
+    <ul class="footer-links">
+      <li><a href="https://www.instagram.com/lil.makings/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="http://www.linkedin.com/in/sarah-kate-ashton-66541827a" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:sarahkateashton21@gmail.com">Email</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 Sarah Kate Ashton</p>
+  </div>
+</footer>
+
+</body>
+</html>
